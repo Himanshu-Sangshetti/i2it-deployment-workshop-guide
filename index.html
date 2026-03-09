@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deploy on AWS — Workshop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Deploy<span>.</span>AWS</a>
+      <span class="badge" id="deployment-badge">Workshop</span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero__label">AWS Deployment Workshop</p>
+      <h1 class="hero__title">
+        Ship it three ways.<br />
+        <span class="hero__accent">S3 · Amplify · EC2</span>
+      </h1>
+      <p class="hero__desc">
+        This is the sample app you will deploy. Static site, managed hosting, or your own server—pick your path and follow the guides in the repo.
+      </p>
+      <a href="#methods" class="btn btn--primary">View deployment options</a>
+    </section>
+
+    <section class="section section--methods" id="methods">
+      <h2 class="section__title">Three ways to deploy</h2>
+      <p class="section__subtitle">Same app, different governance and control.</p>
+
+      <div class="cards">
+        <article class="card card--s3">
+          <div class="card__icon" aria-hidden="true">S3</div>
+          <h3 class="card__title">S3 Static</h3>
+          <p class="card__text">Bucket plus static website hosting. Minimal setup, low cost, ideal for static sites and docs.</p>
+          <ul class="card__tags">
+            <li>Low cost</li>
+            <li>No server</li>
+            <li>CloudFront optional</li>
+          </ul>
+        </article>
+
+        <article class="card card--amplify">
+          <div class="card__icon" aria-hidden="true">Amp</div>
+          <h3 class="card__title">Amplify</h3>
+          <p class="card__text">Connect your repo and get CI/CD and preview URLs. Managed SSL and branch deployments included.</p>
+          <ul class="card__tags">
+            <li>Git-based</li>
+            <li>Preview deploys</li>
+            <li>Managed</li>
+          </ul>
+        </article>
+
+        <article class="card card--ec2">
+          <div class="card__icon" aria-hidden="true">EC2</div>
+          <h3 class="card__title">EC2</h3>
+          <p class="card__text">Your own VM with full control. Run nginx, Node, Python, or anything else. Best when you need custom runtimes or strict governance.</p>
+          <ul class="card__tags">
+            <li>Full control</li>
+            <li>Any stack</li>
+            <li>You manage OS</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--cta">
+      <div class="cta-box">
+        <h2 class="cta-box__title">Ready to deploy?</h2>
+        <p class="cta-box__text">Clone the repo and follow the step-by-step guides for S3, Amplify, or EC2 in the <code>docs/</code> folder.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built for the AWS Deployment Workshop. Deploy this app with S3, Amplify, or EC2.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
