@@ -1,6 +1,6 @@
-# AWS Deployment Workshop
+# AWS Deployment Workshop [For early students in cloud]
 
-A hands-on workshop for deploying a web application on **AWS** using three different approaches: **S3 static hosting**, **AWS Amplify**, and **EC2**. Each option offers a different level of control, governance, and complexity—suitable for different use cases and teams.
+A hands-on workshop for deploying a web application on **AWS** using three different approaches: **S3 static hosting**, **AWS Amplify**, and **EC2** for students of I2IT university
 
 ---
 
